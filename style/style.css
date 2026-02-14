@@ -1,0 +1,183 @@
+html {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Work Sans", sans-serif;
+
+  /* 🌸 Valentine Gradient Background */
+  background: linear-gradient(-45deg, #ff9a9e, #f8c8dc, #ffd6e8, #ffdde1);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+}
+
+/* 🌷 Smooth Animated Gradient */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  height: 100vh;
+  width: 100vh;
+  margin: 0 auto;
+  text-align: center;
+  visibility: hidden;
+  position: relative;
+  overflow: hidden;
+}
+
+.container div.six {
+  top: 10vh;
+  z-index: 1;
+}
+
+.container div.seven,
+.container div.eight {
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+}
+
+.container > div {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 20vh;
+}
+
+.one {
+  font-size: 4.5rem;
+  color: white;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+.two {
+  font-size: 1.2rem;
+  font-weight: lighter;
+  color: white;
+}
+
+.three {
+  font-size: 3rem;
+  color: white;
+}
+
+.four .text-box {
+  width: 600px;
+  margin: 0 auto;
+  border: 3px solid #fff;
+  border-radius: 10px;
+  padding: 15px;
+  position: relative;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  color: white;
+}
+
+.text-box p {
+  margin: 0;
+  text-align: left;
+}
+
+.text-box .fake-btn {
+  position: absolute;
+  right: 5px;
+  bottom: 5px;
+  color: #fff;
+  background-color: #ff4b5c;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.five p {
+  font-size: 2rem;
+  position: absolute;
+  left: 0;
+  right: 0;
+  color: white;
+}
+
+.five .idea-5 {
+  font-size: 4rem;
+}
+
+.idea-6 span {
+  font-size: 15rem;
+  color: white;
+}
+
+.six img {
+  display: inline-block;
+  max-width: 45%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.2);
+}
+
+.baloons img {
+  display: inline-block;
+  position: absolute;
+  width: 200px;
+}
+
+.eight svg {
+  width: 25px;
+  position: absolute;
+  visibility: hidden;
+  z-index: -1;
+}
+
+.wish-hbd {
+  font-size: 3em;
+  margin: 0;
+  color: white;
+}
+
+.wish h5 {
+  font-weight: lighter;
+  font-size: 2rem;
+  margin: 10px 0 0;
+  color: white;
+}
+
+.nine p {
+  font-size: 2rem;
+  font-weight: lighter;
+  color: white;
+}
+
+#replay {
+  z-index: 3;
+  cursor: pointer;
+}
+
+/* 📱 Mobile Responsive */
+@media screen and (max-width: 500px) {
+  .container {
+    width: 90%;
+  }
+
+  .four .text-box {
+    width: 90%;
+  }
+
+  .idea-6 span {
+    font-size: 10rem;
+  }
+
+  .wish-hbd {
+    font-size: 2.3em;
+  }
+
+  .wish h5 {
+    font-size: 1.4rem;
+  }
+
+  .nine p {
+    font-size: 1.5rem;
+  }
+}
